@@ -1,0 +1,15 @@
+name: "mediathek-redirect"
+name: folder
+init: false
+version: "1.0.0"
+description: >-
+  "Provide most recent stream URL for certain mediathek shows (Brandenburg aktuell, Tagesschau, ...)"
+url: "https://github.com/majes-git/mediathek-redirect"
+ports:
+  8000/tcp: 8000
+arch:
+  - aarch64
+  - amd64
+  - armhf
+  - armv7
+  - i386
